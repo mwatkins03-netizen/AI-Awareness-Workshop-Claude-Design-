@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Your Certificate — AI Institute</title>
+<meta name="description" content="Generate and print your AI Institute Certificate from the University of Mississippi." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/styles.css" />
+<link rel="stylesheet" href="assets/css/certificate.css" />
+</head>
+<body class="cert-page">
+
+<div class="cert-toolbar">
+  <a class="back" href="index.html">&larr; Back to the AI Institute</a>
+  <span class="spacer"></span>
+</div>
+
+<div class="cert-controls">
+  <div class="field">
+    <label for="f-name">Your name</label>
+    <input id="f-name" type="text" placeholder="Type your full name" autocomplete="name" />
+  </div>
+  <div class="field">
+    <label for="f-date">Date awarded</label>
+    <input id="f-date" type="date" />
+  </div>
+  <div class="cert-actions">
+    <button class="btn btn-red" id="btn-print" type="button">Print / Save as PDF</button>
+    <button class="btn btn-ghost" id="btn-png" type="button">Download Image</button>
+  </div>
+</div>
+<p class="cert-note">Your name and date print onto the certificate below. Choose <b>Print / Save as PDF</b>, then pick &ldquo;Save as PDF&rdquo; as the destination — set layout to <b>Landscape</b> for the cleanest result.</p>
+
+<div class="empty-hint" id="empty-hint" hidden>
+  <span>You haven't marked any sessions yet. You can still preview the certificate — head back to <a href="index.html#track">Track Progress</a> to check off what you've attended.</span>
+</div>
+
+<div class="cert-stage">
+  <div class="certificate" id="certificate">
+    <div class="cert-inner">
+      <div class="cert-pad">
+
+        <div class="cert-top">
+          <div class="cert-crest">UM</div>
+          <div class="cert-org">
+            <div class="o1">The University of Mississippi</div>
+            <div class="o2">AI Institute &middot; Faculty Development</div>
+          </div>
+        </div>
+        <div class="cert-rule"></div>
+
+        <div class="cert-body">
+          <div class="cert-eyebrow">Certificate of Participation</div>
+          <div class="cert-title">AI Institute</div>
+          <div class="cert-sub">Teaching in the Age of Artificial Intelligence</div>
+
+          <div class="cert-presented">This certifies that</div>
+          <div class="cert-name" id="cert-name">Your Name</div>
+          <p class="cert-statement">engaged in the AI Institute faculty workshop series, completing <b id="cert-count">0 of 5</b> sessions on teaching, learning, and writing in the age of AI.</p>
+
+          <div class="cert-sessions" id="cert-sessions"></div>
+        </div>
+
+        <div class="cert-foot">
+          <div class="cert-sig">
+            <div class="line" id="cert-date">&nbsp;</div>
+            <div class="sig-cap">Date</div>
+          </div>
+          <div class="cert-seal">
+            <div class="s1">AI<br />Institute</div>
+            <div class="s2">Faculty</div>
+            <div class="s3">Development</div>
+          </div>
+          <div class="cert-sig">
+            <div class="line"><span class="sig-name">Marc Watkins</span></div>
+            <div class="sig-cap">Assistant Director of Academic Innovation</div>
+          </div>
+        </div>
+
+        <div class="cert-ai"><span class="d"></span> Site built with AI assistance &middot; human-reviewed</div>
+        <div class="cert-id" id="cert-id">No. &mdash;</div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/certificate.js"></script>
+</body>
+</html>
